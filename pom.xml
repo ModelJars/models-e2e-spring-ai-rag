@@ -17,7 +17,7 @@
     <dependency>
       <groupId>org.modeljars</groupId>
       <artifactId>modeljars</artifactId>
-      <version>0.1.4</version>
+      <version>0.1.6</version>
     </dependency>
     <dependency>
       <groupId>org.modeljars.huggingface</groupId>
@@ -27,12 +27,12 @@
     <dependency>
       <groupId>com.integrallis</groupId>
       <artifactId>models-spring-ai</artifactId>
-      <version>0.2.4</version>
+      <version>0.2.6</version>
     </dependency>
     <dependency>
       <groupId>com.integrallis</groupId>
       <artifactId>models-rag</artifactId>
-      <version>0.2.4</version>
+      <version>0.2.6</version>
     </dependency>
     <dependency>
       <groupId>org.springframework.ai</groupId>
