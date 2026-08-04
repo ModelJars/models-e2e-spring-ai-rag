@@ -83,7 +83,7 @@ public final class SpringAiRagApp {
               .taskExecutor(advisorExecutor::execute)
               .build();
       var chatModel =
-          new ModelsSpringAiChatModel(runtime.model(), runtime.chatTemplate(), defaults);
+          new ModelsSpringAiChatModel(runtime.pipeline(), runtime.chatTemplate(), defaults);
       var client = ChatClient.builder(chatModel).defaultAdvisors(advisor).build();
       var answer =
           client.prompt().user(question).call().content();
@@ -91,7 +91,7 @@ public final class SpringAiRagApp {
       answer = grounded.text();
 
       System.out.println("Template: " + runtime.chatTemplate().id());
-      System.out.println("Backend: " + runtime.model().diagnostics().backend());
+      System.out.println("Backend: " + runtime.pipeline().diagnostics().backend());
       System.out.println("Retrieved: " + lastRetrievedIds);
       System.out.println("Grounding: " + grounded.decision());
       System.out.println("Answer: " + answer);

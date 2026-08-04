@@ -1,6 +1,6 @@
 # Models + Spring AI RAG end-to-end test
 
-This app uses Spring AI's modular RAG advisor and `ChatClient`, the Models 0.2.4
+This app uses Spring AI's modular RAG advisor and `ChatClient`, the Models 0.2.6
 Spring AI adapter, and a qualified local Qwen3 ModelJar. It retrieves one document,
 screens it with `GroundedRagPrompt`, augments the query, runs local inference, validates
 the output with `GroundedAnswerPolicy`, and verifies both retrieval and generation.
